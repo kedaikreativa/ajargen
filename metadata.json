@@ -1,0 +1,6 @@
+{
+  "name": "AjarGen",
+  "description": "Asisten Bahan Ajar Digital untuk menyusun bahan ajar yang terstruktur dan selaras secara pedagogis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

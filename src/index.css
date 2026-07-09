@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #f9fafb;
+}
+
+@media print {
+  /* Hide everything by default */
+  body * {
+    visibility: hidden;
+  }
+  
+  /* Show only the printable content */
+  #printable-content, #printable-content * {
+    visibility: visible;
+  }
+  
+  /* Reset positioning for the printable content */
+  #printable-content {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  
+  /* Hide the image if we don't want it, or just let it print */
+  /* Remove backgrounds to save ink */
+  .bg-white {
+    background-color: transparent !important;
+  }
+}
